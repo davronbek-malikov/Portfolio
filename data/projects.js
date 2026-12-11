@@ -44,7 +44,7 @@ export const llmProjects = [
       "Multi-role AI learning platform for students, teachers and admins: courses, progress tracking, onboarding and an admin CMS",
       "One provider-agnostic agent engine serves three role-based assistants, with streaming answers, usage tracking and cost limits across Claude, OpenAI and local open-weight models",
       "Permission-aware RAG over course documents: access control is enforced in the database query, so users only retrieve what they are allowed to see, and every answer cites its sources",
-      "Security by design: prompt-injection defense, with authorization handled in code rather than in the prompt",
+      "Production engineering: automatic provider fallback, 3-tier guardrails with prompt-injection defense, and idempotency-key handling for safe retries",
       "Production quality: 206 automated tests across authorization, security, the AI engine and RAG, all passing",
     ],
     metrics: [{ value: "206", label: "automated tests passing" }, { value: "3", label: "role-based AI assistants" }],
@@ -385,6 +385,6 @@ export const profile = {
     email: "mailto:davronbekmalikov96@gmail.com",
     github: "https://github.com/davronbek-malikov",
     linkedin: "https://www.linkedin.com/in/davronbek-malikov",
-    cv: "/Davronbek_Malikov_CV.pdf?v=20261123", // same file as /cv.pdf (kept for old links); new name avoids stale browser caches
+    cv: "/Davronbek_Malikov_CV.pdf?v=20261211", // same file as /cv.pdf (kept for old links); new name avoids stale browser caches
   },
 };
