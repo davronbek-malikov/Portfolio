@@ -113,8 +113,8 @@ detection (tsfresh, 1-D CNN, LSTM, TimesFM, Lag-Llama, Moirai, Isolation Forest,
 
 \textbf{ERA Academy}: multi-agent EdTech platform with permission-aware RAG \hfill \href{https://github.com/malikov-davronbek/ERA/tree/phase-1-foundation}{[GitHub]} $\cdot$ \href{https://era-academy.vercel.app}{\textbf{[Live]}}
 \begin{itemize}
-    \item Multi-role learning platform where one provider-agnostic agent engine serves three assistants (tutor, teacher, admin) across Claude, OpenAI, and local open-weight models, with streaming, usage tracking, and cost limits.
-    \item Permission-aware RAG over course documents: access control enforced in the database query, every answer cites its sources, prompt-injection defense; 206 automated tests. \textit{Deployment:} Vercel and Supabase (pgvector).
+    \item One provider-agnostic agent engine serves three role-based assistants (tutor, teacher, admin) across Claude, OpenAI, and local open-weight models, with automatic provider fallback, streaming, usage tracking, and cost limits.
+    \item Production engineering: 3-tier guardrails with prompt-injection defense, idempotency-key handling for safe retries, and permission-aware RAG (pgvector) with access control enforced in the database query and cited answers; 206 automated tests.
 \end{itemize}
 
 \textbf{Touchline}: AI scouting copilot (LangGraph, hybrid RAG, LangSmith) \hfill \href{https://github.com/davronbek-malikov/touchline}{[GitHub]}
