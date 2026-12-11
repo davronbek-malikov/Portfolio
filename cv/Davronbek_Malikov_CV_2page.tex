@@ -59,8 +59,9 @@ on-premise servers while keeping most of their performance, and
 developing enterprise knowledge systems using hybrid RAG, GraphRAG, and ontology-based knowledge graphs (Neo4j).
 
 \smallskip
-Builds end-to-end predictive models, including feature engineering, leakage-safe validation, XGBoost, LightGBM, stacking
-ensembles, Optuna hyperparameter optimization, and SHAP-based explainability. Author of five first-author research
+Builds end-to-end predictive and time-series models, including feature engineering, leakage-safe validation, XGBoost,
+LightGBM, stacking ensembles, Optuna tuning, SHAP explainability, anomaly detection (Isolation Forest, PyOD), and
+time-series foundation models (TimesFM, Lag-Llama, Moirai). Author of five first-author research
 papers, including two published in SCIE-indexed journals, with published models achieving up to 17\% improvement in
 prediction accuracy and deployed as live applications.
 
@@ -68,11 +69,12 @@ prediction accuracy and deployed as live applications.
 \section*{Technical Skills}
 \begin{itemize}
     \item \textbf{Machine Learning:} Scikit-learn, XGBoost, LightGBM, ensemble learning, Optuna, SHAP, feature engineering, clustering, AutoML, Pandas, NumPy
-    \item \textbf{Deep Learning \& Vision:} PyTorch, TensorFlow/Keras, Hugging Face (Transformers, PEFT), CNNs, YOLO, OpenCV
+    \item \textbf{Deep Learning \& Vision:} PyTorch, TensorFlow/Keras, Hugging Face (Transformers, PEFT), BERT, 1-D CNN, LSTM, CNNs, YOLO, OpenCV
+    \item \textbf{Time Series \& Anomaly Detection:} forecasting, tsfresh, 1-D CNN/LSTM/Transformer models, TimesFM, Lag-Llama, Moirai, Isolation Forest, PyOD
     \item \textbf{LLM Post-training \& Inference:} SFT, LoRA/QLoRA, DPO, RLHF (PPO, RLOO), quantization (GGUF, AWQ, GPTQ), vLLM, Ollama, llama.cpp
     \item \textbf{RAG \& Retrieval:} document parsing (PDF, DOCX), chunking strategies, embedding models (Sentence Transformers), hybrid search (BM25 + dense, RRF), cross-encoder reranking, permission-aware retrieval, cited and grounded answers, RAG evaluation (Ragas, golden sets)
     \item \textbf{Knowledge Graphs \& Vector DBs:} GraphRAG, knowledge graph construction, ontology modeling, Neo4j (Cypher), pgvector, Qdrant, Milvus
-    \item \textbf{Agents \& Evaluation:} LangGraph, LangChain, multi-agent systems, tool calling, structured outputs, agent memory, MCP, A2A, prompt engineering, guardrails, LangSmith, Arize Phoenix, DeepEval, LLM-as-a-Judge
+    \item \textbf{Agents \& Evaluation:} LangGraph, LangChain, multi-agent systems, tool calling, structured outputs, agent memory, MCP, A2A, prompt engineering, guardrails, decision models (Jev), LangSmith, Arize Phoenix, DeepEval, LLM-as-a-Judge
     \item \textbf{MLOps \& Cloud:} Docker, AWS, S3, MinIO, MLflow, Weights \& Biases, GitHub Actions (CI/CD), model serving
     \item \textbf{Backend \& Data:} Python, FastAPI, SQL, PostgreSQL, Redis, Kafka, Next.js
 \end{itemize}
@@ -86,8 +88,9 @@ prediction accuracy and deployed as live applications.
 and cloud deployment; set engineering standards, run code reviews, and mentor engineers.
     \item \textbf{Multi-Agent Orchestration Platform:} central hub that plans, routes, and monitors specialized sub-agents
 (automated market reports, a financial-document RAG assistant, an enterprise-messenger chatbot).
-    \item \textbf{Legal Research Assistant:} multi-LLM ensemble that queries several models in parallel, aggregates their
-answers, and verifies every cited regional legal precedent before it reaches the user.
+    \item \textbf{Legal Research Assistant:} multi-LLM ensemble that aggregates parallel answers and verifies every cited precedent.
+    \item \textbf{Construction Decision System:} applied Jev (TypeSafe AI), a decision model that returns calibrated choices
+and scores instead of free text, to automated judgement and classification in construction.
     \item \textbf{On-Premise AI Platform:} every agent runs locally on open-weight LLMs (Llama 4, Qwen3), so no data leaves the
 client; also a meeting-intelligence agent and per-employee assistants. Stack: SFT/LoRA, DPO, hybrid RAG and GraphRAG
 (pgvector, Qdrant, Neo4j), LangGraph, LangSmith, Arize Phoenix.
@@ -96,7 +99,8 @@ client; also a meeting-intelligence agent and per-employee assistants. Stack: SF
 \textbf{Graduate Researcher}, Gyeongsang National University, South Korea \hfill 2018--2025
 \begin{itemize}
     \item Big Data Systems Software Lab (2022--2025): ML for soccer analytics, covering salary prediction with traditional ML and
-AutoML, a dual expected/actual-goals performance model, and injury-type prediction. Distributed Systems Lab
+AutoML, a dual expected/actual-goals performance model, and injury-type prediction; time-series modeling and anomaly
+detection (tsfresh, 1-D CNN, LSTM, TimesFM, Lag-Llama, Moirai, Isolation Forest, PyOD). Distributed Systems Lab
 (2018--2021): mathematics for distributed systems. 5 first-author papers.
 \end{itemize}
 
@@ -118,7 +122,7 @@ AutoML, a dual expected/actual-goals performance model, and injury-type predicti
 \textbf{Touchline}: AI scouting copilot (LangGraph, hybrid RAG, LangSmith) \hfill \href{https://github.com/davronbek-malikov/touchline}{[GitHub]}
 \begin{itemize}
     \item A scout describes the player they need in plain language and gets a ranked shortlist and a cited report; LangGraph agent with validated tool calling and human-in-the-loop approval, so the model never invents numbers.
-    \item Hybrid RAG (dense + BM25) over a warehouse of 50,149 players; quality tracked in LangSmith on a 120-question benchmark (accuracy, precision/recall, grounding, hallucination checks); 102 automated tests. \textit{Deployment:} not yet public (FastAPI, Next.js, DuckDB, Qdrant).
+    \item Hybrid RAG (dense + BM25) over a warehouse of 50,149 players; quality tracked in LangSmith on a 120-question benchmark (accuracy, precision/recall, grounding, hallucination checks); 102 automated tests.
 \end{itemize}
 
 \textbf{TACTIQ}: evidence-first football intelligence (RAG, Qdrant, on-premise LLMs) \hfill \href{https://github.com/davronbek-malikov/TACTIQ}{[GitHub]}
@@ -130,13 +134,13 @@ AutoML, a dual expected/actual-goals performance model, and injury-type predicti
 \textbf{TeachHelp}: LLM post-training into an Uzbek/English teaching assistant \hfill \href{https://github.com/davronbek-malikov/Post_Training}{[GitHub]} $\cdot$ \href{https://teach-help.vercel.app}{\textbf{[Live]}}
 \begin{itemize}
     \item End-to-end post-training of Qwen2.5-1.5B with SFT, DPO, and RLHF on free GPUs: accuracy on a held-out test rose from 22\% to 65\%, and 4-bit QLoRA came within 2 points of LoRA.
-    \item Found and fixed a length bias in DPO (implemented from scratch); the final model refuses all harmful requests (8/8); RLHF with reward models (PPO, RLOO) and reward-hacking checks; 14 model versions benchmarked. \textit{Deployment:} Vercel UI; FastAPI model server on a Kaggle T4 GPU.
+    \item Found and fixed a length bias in DPO (implemented from scratch); the final model refuses all harmful requests (8/8); RLHF with reward models (PPO, RLOO) and reward-hacking checks; 14 model versions benchmarked.
 \end{itemize}
 
 \textbf{Portiq}: multi-agent career platform (LangGraph, Kafka, A2A, pgvector) \hfill \href{https://portiq-gamma.vercel.app}{\textbf{[Live]}}
 \begin{itemize}
     \item 11 specialized agents find jobs, explain skill gaps, and run mock interviews; an event-driven LangGraph orchestrator routes work over Kafka and A2A, and a judge agent reviews every output before users see it.
-    \item Job pipeline from 4 sources with salary normalization, de-duplication, and scam filtering; explainable matching with pgvector; distributed tracing with OpenTelemetry and Jaeger. \textit{Deployment:} Vercel UI; agents, Kafka, PostgreSQL, Redis in Docker.
+    \item Job pipeline from 4 sources with salary normalization, de-duplication, and scam filtering; explainable matching with pgvector; OpenTelemetry and Jaeger tracing; agents run in Docker.
 \end{itemize}
 
 \group{Machine Learning \& Deep Learning}
@@ -155,7 +159,7 @@ AutoML, a dual expected/actual-goals performance model, and injury-type predicti
 \textbf{TacticalDNA}: unsupervised player-archetype discovery \hfill \href{https://github.com/davronbek-malikov/tactical-dna}{[GitHub]} $\cdot$ \href{https://soccer-player-clustering.onrender.com}{\textbf{[Live]}}
 \begin{itemize}
     \item Discovers player archetypes from 6,314 player-seasons across three European leagues to help scouts find comparable players; four clustering algorithms compared on three validation metrics.
-    \item Similarity search finds statistical twins (a blind stat line matched prime Messi at 98\%). \textit{Deployment:} Streamlit on Render.
+    \item Similarity search finds statistical twins (a blind stat line matched prime Messi at 98\%); Streamlit app.
 \end{itemize}
 
 

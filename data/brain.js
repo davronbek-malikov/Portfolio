@@ -56,7 +56,7 @@ export const skills = [
   { id: "tools", region: "agents", short: "Tool calling", name: "Tool and function calling with schema validation", uses: ["touchline", "era-academy"] },
   { id: "mcp", region: "agents", short: "MCP", name: "Model Context Protocol (MCP)", uses: ["work"] },
   { id: "a2a", region: "agents", short: "A2A", name: "Agent-to-agent protocol (A2A)", uses: ["portiq"] },
-  { id: "jev", region: "agents", short: "Jev", name: "Jev decision model (TypeSafe AI) for an industrial-safety decision system", uses: ["work"] },
+  { id: "jev", region: "agents", short: "Jev", name: "Jev decision model (TypeSafe AI) for automated judgement and classification in construction", uses: ["work"] },
   { id: "memory", region: "agents", short: "Agent memory", name: "Agent memory (persistent conversational memory)", uses: ["kotib"] },
   { id: "guardrails", region: "agents", short: "Guardrails", name: "Guardrails and prompt-injection defense", uses: ["era-academy"] },
 

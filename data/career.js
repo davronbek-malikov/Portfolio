@@ -31,7 +31,7 @@ export const experience = [
     bullets: [
       "Lead the AI engineering team building autonomous agent systems and enterprise AI products.",
       "Architect and ship production-grade AI agents for enterprise clients: multi-agent orchestration, legal research, meeting intelligence, and per-employee assistants.",
-      "Industrial-safety decision system built on Jev (TypeSafe AI), a decision model that returns calibrated choices and scores instead of free text.",
+      "Construction decision system built on Jev (TypeSafe AI): automated judgement and classification with a decision model that returns calibrated choices and scores instead of free text.",
       "Drive end-to-end development from research and prototyping to deployment on cloud and on-prem infrastructure.",
     ],
   },
@@ -81,7 +81,7 @@ export const timeline = [
     role: "AI Engineer & Team Lead",
     org: "TripleH, Seoul",
     period: "Dec 2025 – Present",
-    text: "Lead the team building on-premise multi-agent LLM systems for enterprise clients: agents, RAG, post-training, quantized deployment on small servers, observability with LangSmith and Arize Phoenix, and an industrial-safety decision system on the Jev decision model.",
+    text: "Lead the team building on-premise multi-agent LLM systems for enterprise clients: agents, RAG, post-training, quantized deployment on small servers, observability with LangSmith and Arize Phoenix, and Jev (decision models) for automated judgement and classification in construction.",
   },
   {
     role: "Graduate Researcher",
@@ -110,7 +110,7 @@ export const skills = [
   { group: "LLM Post-training & Inference", items: "SFT, LoRA, QLoRA, DPO, RLHF (reward models, PPO, RLOO), 4-bit quantization (GGUF, AWQ, GPTQ) to run LLMs and sLLMs on edge devices and small servers, vLLM, Ollama, llama.cpp" },
   { group: "RAG & Retrieval", items: "document parsing (PDF, DOCX), chunking strategies, embedding models (Sentence Transformers), hybrid search (BM25 + dense, RRF), cross-encoder reranking, permission-aware retrieval, cited and grounded answers, RAG evaluation (Ragas, golden sets)" },
   { group: "Knowledge Graphs & Vector Databases", items: "GraphRAG, knowledge graph construction, ontology modeling, Neo4j (Cypher), pgvector, Qdrant, Milvus" },
-  { group: "AI Agents", items: "LangGraph, LangChain, multi-agent systems (orchestrator, router, judge), tool calling, structured outputs, agent memory, MCP, A2A, prompt engineering, guardrails, decision models (Jev by TypeSafe AI, used at work for an industrial-safety decision system)" },
+  { group: "AI Agents", items: "LangGraph, LangChain, multi-agent systems (orchestrator, router, judge), tool calling, structured outputs, agent memory, MCP, A2A, prompt engineering, guardrails, decision models (Jev by TypeSafe AI, used at work for automated judgement and classification in construction)" },
   { group: "LLM Evaluation & Observability", items: "LangSmith, Arize Phoenix, Ragas, DeepEval, LLM-as-a-Judge, OpenTelemetry and Jaeger" },
   { group: "MLOps & Cloud", items: "Docker, AWS, S3 and MinIO object storage, MLflow, Weights & Biases, CI/CD with GitHub Actions, model serving with FastAPI and Gradio" },
   { group: "Backend & Data", items: "Python, FastAPI, SQL, PostgreSQL, Redis, Kafka, Next.js" },
