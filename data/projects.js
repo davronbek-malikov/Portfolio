@@ -379,7 +379,7 @@ export const profile = {
   title: "ML / LLM & RAG Engineer",
   roles: ["ML / LLM & RAG Engineer", "Ph.D. in AI Convergence Engineering"],
   tagline:
-    "AI Engineer & Team Lead with a Ph.D. I build end-to-end machine learning systems: predictive and time-series models with supervised learning, gradient boosting and stacking ensembles, deep learning, anomaly detection and computer vision, with leakage-safe validation, Optuna tuning and SHAP explainability, published in SCIE journals and deployed as live apps. On the LLM side, I lead on-premise multi-agent systems for enterprise clients: post-training (SFT, LoRA/QLoRA, DPO), compressing LLMs into small, quantized models that run on edge devices and small servers while keeping most of the original model's performance, and hybrid RAG, GraphRAG and ontology-based knowledge graphs (Neo4j).",
+    "AI Engineer & Team Lead with a Ph.D. I build end-to-end machine learning systems: predictive and time-series models with supervised learning, gradient boosting and stacking ensembles, deep learning, anomaly detection and computer vision, with leakage-safe validation, Optuna tuning and SHAP explainability, published in SCIE journals and deployed as live apps. On the LLM side, I lead on-premise multi-agent systems for enterprise clients: post-training (SFT, LoRA/QLoRA, DPO), compressing LLMs into small, quantized models that run on edge devices and small servers while keeping most of the original model's performance, hybrid RAG, GraphRAG, ontology-based knowledge graphs (Neo4j), and decision models (Jev) for industrial safety.",
   setName: "Ph.D.",
   links: {
     email: "mailto:davronbekmalikov96@gmail.com",
