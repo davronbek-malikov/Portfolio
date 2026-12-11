@@ -237,20 +237,20 @@ export const heroTitle = {
 };
 
 export const taglineKo =
-  "박사 학위를 보유한 AI 엔지니어 겸 팀 리드입니다. 지도학습, 그래디언트 부스팅과 스태킹 앙상블, 딥러닝, 컴퓨터 비전을 활용한 예측 모델을 데이터 누수 방지 검증, Optuna 튜닝, SHAP 기반 설명까지 엔드투엔드로 구축하며, 그 결과를 SCIE 저널에 게재하고 실제 서비스로 배포했습니다. LLM 분야에서는 기업 고객을 위한 온프레미스 멀티 에이전트 시스템 개발을 이끌고 있습니다. 포스트 트레이닝(SFT, LoRA/QLoRA, DPO), 원래 성능을 최대한 유지하면서 엣지 디바이스와 소형 서버에서 구동되는 경량 양자화 모델(sLLM)로의 압축, 그리고 하이브리드 RAG, GraphRAG, 온톨로지 기반 지식 그래프(Neo4j)를 담당합니다.";
+  "박사 학위를 보유한 AI 엔지니어 겸 팀 리드입니다. 지도학습, 그래디언트 부스팅과 스태킹 앙상블, 딥러닝, 이상 탐지, 컴퓨터 비전을 활용한 예측 및 시계열 모델을 데이터 누수 방지 검증, Optuna 튜닝, SHAP 기반 설명까지 엔드투엔드로 구축하며, 그 결과를 SCIE 저널에 게재하고 실제 서비스로 배포했습니다. LLM 분야에서는 기업 고객을 위한 온프레미스 멀티 에이전트 시스템 개발을 이끌고 있습니다. 포스트 트레이닝(SFT, LoRA/QLoRA, DPO), 원래 성능을 최대한 유지하면서 엣지 디바이스와 소형 서버에서 구동되는 경량 양자화 모델(sLLM)로의 압축, 그리고 하이브리드 RAG, GraphRAG, 온톨로지 기반 지식 그래프(Neo4j)를 담당합니다.";
 
 export const timelineKo = [
   {
     role: "AI 엔지니어 & 팀 리드",
     org: "TripleH, 서울",
     period: "2025.12 – 현재",
-    text: "기업 고객을 위한 온프레미스 멀티 에이전트 LLM 시스템을 개발하는 팀을 이끌고 있습니다. 에이전트, RAG, 포스트 트레이닝, 소형 서버용 양자화 배포, LangSmith와 Arize Phoenix를 활용한 모니터링을 담당합니다.",
+    text: "기업 고객을 위한 온프레미스 멀티 에이전트 LLM 시스템을 개발하는 팀을 이끌고 있습니다. 에이전트, RAG, 포스트 트레이닝, 소형 서버용 양자화 배포, LangSmith와 Arize Phoenix를 활용한 모니터링, 그리고 Jev 의사결정 모델 기반의 산업 안전 의사결정 시스템을 담당합니다.",
   },
   {
     role: "대학원 연구원",
     org: "경상국립대학교",
     period: "2018 – 2025",
-    text: "축구 데이터 분석을 위한 머신러닝(연봉, 경기력, 부상 예측)과 분산 시스템을 위한 수학을 연구했습니다. 제1저자 논문 5편(SCIE 2편).",
+    text: "축구 데이터 분석을 위한 머신러닝(연봉, 경기력, 부상 예측), 시계열 모델링과 이상 탐지, 분산 시스템을 위한 수학을 연구했습니다. 제1저자 논문 5편(SCIE 2편).",
   },
   {
     role: "AI 강사 (파트타임)",
@@ -270,12 +270,12 @@ export const aboutSummary = {
   en: [
     "Ph.D. in AI Convergence Engineering and AI Engineer & Team Lead at TripleH, leading the design and development of on-premise multi-agent AI systems for enterprise clients: system architecture, LLM orchestration, RAG pipelines, agent workflows, and observability with LangGraph, LangSmith and Arize Phoenix.",
     "On the LLM side I post-train models with SFT, LoRA, QLoRA, DPO and RLHF on limited GPU, improving a Qwen2.5-1.5B model's accuracy on a held-out bilingual (Uzbek/English) teaching test from 22% to 65%. I compress models with 4-bit quantization (GGUF, AWQ, GPTQ) so they run on edge devices and small on-premise servers, and build enterprise knowledge systems with hybrid RAG, GraphRAG and ontology-based knowledge graphs (Neo4j).",
-    "On the ML side I build end-to-end prediction models: feature engineering, leakage-safe validation, XGBoost, LightGBM, stacking ensembles, Optuna tuning and SHAP explainability. Author of 5 first-author papers, including 2 in SCIE journals, with published models improving prediction accuracy by up to 17% and deployed as live apps.",
+    "On the ML side I build end-to-end prediction and time-series models: feature engineering, leakage-safe validation, XGBoost, LightGBM, stacking ensembles, Optuna tuning, SHAP explainability, and anomaly detection (Isolation Forest, PyOD) with time-series foundation models (TimesFM, Lag-Llama, Moirai). Author of 5 first-author papers, including 2 in SCIE journals, with published models improving prediction accuracy by up to 17% and deployed as live apps.",
   ],
   ko: [
     "AI융합공학 박사이자 TripleH의 AI 엔지니어 겸 팀 리드로서, 기업 고객을 위한 온프레미스 멀티 에이전트 AI 시스템의 설계와 개발을 이끌고 있습니다. 시스템 아키텍처, LLM 오케스트레이션, RAG 파이프라인, 에이전트 워크플로, 그리고 LangGraph, LangSmith, Arize Phoenix를 활용한 모니터링을 담당합니다.",
     "LLM 분야에서는 제한된 GPU 환경에서 SFT, LoRA, QLoRA, DPO, RLHF로 모델을 포스트 트레이닝하여, Qwen2.5-1.5B 모델의 이중 언어(우즈베크어/영어) 교육용 테스트 정확도를 22%에서 65%로 향상시켰습니다. 4비트 양자화(GGUF, AWQ, GPTQ)로 모델을 경량화해 엣지 디바이스와 소형 온프레미스 서버에서 구동하고, 하이브리드 RAG, GraphRAG, 온톨로지 기반 지식 그래프(Neo4j)로 기업용 지식 시스템을 구축합니다.",
-    "머신러닝 분야에서는 피처 엔지니어링, 데이터 누수 방지 검증, XGBoost, LightGBM, 스태킹 앙상블, Optuna 튜닝, SHAP 기반 설명까지 예측 모델을 엔드투엔드로 구축합니다. 제1저자 논문 5편(SCIE 2편)을 발표했으며, 게재된 모델은 예측 정확도를 최대 17% 개선했고 실제 서비스로 배포되었습니다.",
+    "머신러닝 분야에서는 피처 엔지니어링, 데이터 누수 방지 검증, XGBoost, LightGBM, 스태킹 앙상블, Optuna 튜닝, SHAP 기반 설명까지 예측 및 시계열 모델을 엔드투엔드로 구축하며, Isolation Forest와 PyOD를 활용한 이상 탐지와 시계열 파운데이션 모델(TimesFM, Lag-Llama, Moirai)도 다룹니다. 제1저자 논문 5편(SCIE 2편)을 발표했으며, 게재된 모델은 예측 정확도를 최대 17% 개선했고 실제 서비스로 배포되었습니다.",
   ],
 };
 
@@ -287,6 +287,7 @@ export const experienceKo = [
     bullets: [
       "자율 에이전트 시스템과 기업용 AI 제품을 개발하는 AI 엔지니어링 팀을 이끌고 있습니다.",
       "기업 고객을 위한 실서비스 수준의 AI 에이전트를 설계하고 출시합니다: 멀티 에이전트 오케스트레이션, 법률 리서치, 회의 인텔리전스, 직원별 AI 어시스턴트.",
+      "텍스트 대신 보정된 선택과 점수를 반환하는 의사결정 모델 Jev(TypeSafe AI)를 기반으로 산업 안전 의사결정 시스템을 구축했습니다.",
       "연구와 프로토타이핑부터 클라우드 및 온프레미스 인프라 배포까지 전 과정을 주도합니다.",
     ],
   },
@@ -306,6 +307,7 @@ export const experienceKo = [
     period: "2022 – 2025",
     bullets: [
       "축구 데이터 분석을 위한 머신러닝: 전통적 ML과 AutoML을 활용한 연봉 예측, 기대 득점/실제 득점 이중 예측 모델, 부상 유형 예측.",
+      "시계열 모델링과 이상 탐지: tsfresh 피처, 1-D CNN·LSTM·Transformer 모델, 파운데이션 모델(TimesFM, Lag-Llama, Moirai), Isolation Forest와 PyOD.",
       "제1저자 논문 4편 게재 (SCIE 2편, KSCIE 1편, 국제 학술대회 1편).",
     ],
   },

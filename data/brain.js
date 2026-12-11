@@ -56,6 +56,7 @@ export const skills = [
   { id: "tools", region: "agents", short: "Tool calling", name: "Tool and function calling with schema validation", uses: ["touchline", "era-academy"] },
   { id: "mcp", region: "agents", short: "MCP", name: "Model Context Protocol (MCP)", uses: ["work"] },
   { id: "a2a", region: "agents", short: "A2A", name: "Agent-to-agent protocol (A2A)", uses: ["portiq"] },
+  { id: "jev", region: "agents", short: "Jev", name: "Jev decision model (TypeSafe AI) for an industrial-safety decision system", uses: ["work"] },
   { id: "memory", region: "agents", short: "Agent memory", name: "Agent memory (persistent conversational memory)", uses: ["kotib"] },
   { id: "guardrails", region: "agents", short: "Guardrails", name: "Guardrails and prompt-injection defense", uses: ["era-academy"] },
 
@@ -82,6 +83,9 @@ export const skills = [
   { id: "pytorch", region: "dl", short: "PyTorch", name: "PyTorch", uses: ["llm-from-scratch", "llm-engineering", "computer-vision"] },
   { id: "tensorflow", region: "dl", short: "TensorFlow", name: "TensorFlow / Keras", uses: ["teaching"] },
   { id: "hf", region: "dl", short: "Hugging Face", name: "Hugging Face Transformers, PEFT and Datasets", uses: ["llm-engineering", "llm-from-scratch", "tactiq"] },
+  { id: "seqmodels", region: "dl", short: "LSTM / 1-D CNN", name: "Sequence models: 1-D CNN, LSTM and Transformers for time series (Ph.D. research)", uses: ["research"] },
+  { id: "tsfm", region: "dl", short: "TimesFM", name: "Time-series foundation models: TimesFM, Lag-Llama, Moirai (Ph.D. research)", uses: ["research"] },
+  { id: "bert", region: "dl", short: "BERT", name: "BERT and encoder models", uses: ["research", "teaching"] },
   { id: "transformer", region: "dl", short: "Transformers", name: "Transformer architecture (GPT-style model written from scratch)", uses: ["llm-from-scratch"] },
   { id: "cnn", region: "dl", short: "CNNs", name: "Convolutional neural networks", uses: ["computer-vision", "teaching"] },
   { id: "yolo", region: "dl", short: "YOLO", name: "YOLO object detection (project coming soon)", uses: ["computer-vision", "teaching"] },
@@ -95,6 +99,8 @@ export const skills = [
   { id: "shap", region: "ml", short: "SHAP", name: "SHAP explainability", uses: ["supervised-ml"] },
   { id: "features", region: "ml", short: "Feature eng.", name: "Feature engineering", uses: ["supervised-ml", "research"] },
   { id: "unsupervised", region: "ml", short: "Clustering", name: "Unsupervised learning (KMeans, DBSCAN, Gaussian Mixture)", uses: ["unsupervised-ml"] },
+  { id: "timeseries", region: "ml", short: "Time series", name: "Time-series forecasting with tsfresh features (Ph.D. research)", uses: ["research"] },
+  { id: "anomaly", region: "ml", short: "Anomaly det.", name: "Anomaly detection with Isolation Forest and PyOD (Ph.D. research)", uses: ["research"] },
   { id: "pandas", region: "ml", short: "Pandas", name: "Pandas and NumPy", uses: ["supervised-ml", "unsupervised-ml", "research"] },
 
   // MLOps and cloud

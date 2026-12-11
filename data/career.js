@@ -31,6 +31,7 @@ export const experience = [
     bullets: [
       "Lead the AI engineering team building autonomous agent systems and enterprise AI products.",
       "Architect and ship production-grade AI agents for enterprise clients: multi-agent orchestration, legal research, meeting intelligence, and per-employee assistants.",
+      "Industrial-safety decision system built on Jev (TypeSafe AI), a decision model that returns calibrated choices and scores instead of free text.",
       "Drive end-to-end development from research and prototyping to deployment on cloud and on-prem infrastructure.",
     ],
   },
@@ -50,6 +51,7 @@ export const experience = [
     period: "2022 – 2025",
     bullets: [
       "ML for soccer analytics, covering salary prediction with traditional ML and AutoML, a dual expected/actual-goals model, and injury-type prediction.",
+      "Time-series modeling and anomaly detection: tsfresh features, 1-D CNN, LSTM and Transformer models, foundation models (TimesFM, Lag-Llama, Moirai), Isolation Forest and PyOD.",
       "Published 4 first-author papers (2 SCIE, 1 KSCIE, 1 international conference).",
     ],
   },
@@ -79,13 +81,13 @@ export const timeline = [
     role: "AI Engineer & Team Lead",
     org: "TripleH, Seoul",
     period: "Dec 2025 – Present",
-    text: "Lead the team building on-premise multi-agent LLM systems for enterprise clients: agents, RAG, post-training, quantized deployment on small servers, and observability with LangSmith and Arize Phoenix.",
+    text: "Lead the team building on-premise multi-agent LLM systems for enterprise clients: agents, RAG, post-training, quantized deployment on small servers, observability with LangSmith and Arize Phoenix, and an industrial-safety decision system on the Jev decision model.",
   },
   {
     role: "Graduate Researcher",
     org: "Gyeongsang National University",
     period: "2018 – 2025",
-    text: "Machine learning for soccer analytics (salary, performance and injury prediction) and mathematics for distributed systems. 5 first-author papers, including 2 in SCIE journals.",
+    text: "Machine learning for soccer analytics (salary, performance and injury prediction), time-series modeling and anomaly detection, and mathematics for distributed systems. 5 first-author papers, including 2 in SCIE journals.",
   },
   {
     role: "AI Educator (part-time)",
@@ -103,11 +105,12 @@ export const timeline = [
 
 export const skills = [
   { group: "Machine Learning", items: "Scikit-learn, XGBoost, LightGBM, ensemble learning (stacking, voting), Optuna, SHAP, feature engineering, leakage-safe validation, clustering, AutoML, Pandas, NumPy" },
-  { group: "Deep Learning & Computer Vision", items: "PyTorch, TensorFlow/Keras, Hugging Face, Transformer architectures (including a GPT-style model written from scratch), CNNs, YOLO, OpenCV" },
+  { group: "Deep Learning & Computer Vision", items: "PyTorch, TensorFlow/Keras, Hugging Face, Transformer architectures (including a GPT-style model written from scratch), BERT, 1-D CNN, LSTM, CNNs, YOLO, OpenCV" },
+  { group: "Time Series & Anomaly Detection (Ph.D. research)", items: "time-series forecasting, tsfresh feature extraction, 1-D CNN, LSTM and Transformer models, time-series foundation models (TimesFM by Google, Lag-Llama, Moirai by Salesforce), anomaly detection with Isolation Forest and PyOD" },
   { group: "LLM Post-training & Inference", items: "SFT, LoRA, QLoRA, DPO, RLHF (reward models, PPO, RLOO), 4-bit quantization (GGUF, AWQ, GPTQ) to run LLMs and sLLMs on edge devices and small servers, vLLM, Ollama, llama.cpp" },
   { group: "RAG & Retrieval", items: "document parsing (PDF, DOCX), chunking strategies, embedding models (Sentence Transformers), hybrid search (BM25 + dense, RRF), cross-encoder reranking, permission-aware retrieval, cited and grounded answers, RAG evaluation (Ragas, golden sets)" },
   { group: "Knowledge Graphs & Vector Databases", items: "GraphRAG, knowledge graph construction, ontology modeling, Neo4j (Cypher), pgvector, Qdrant, Milvus" },
-  { group: "AI Agents", items: "LangGraph, LangChain, multi-agent systems (orchestrator, router, judge), tool calling, structured outputs, agent memory, MCP, A2A, prompt engineering, guardrails" },
+  { group: "AI Agents", items: "LangGraph, LangChain, multi-agent systems (orchestrator, router, judge), tool calling, structured outputs, agent memory, MCP, A2A, prompt engineering, guardrails, decision models (Jev by TypeSafe AI, used at work for an industrial-safety decision system)" },
   { group: "LLM Evaluation & Observability", items: "LangSmith, Arize Phoenix, Ragas, DeepEval, LLM-as-a-Judge, OpenTelemetry and Jaeger" },
   { group: "MLOps & Cloud", items: "Docker, AWS, S3 and MinIO object storage, MLflow, Weights & Biases, CI/CD with GitHub Actions, model serving with FastAPI and Gradio" },
   { group: "Backend & Data", items: "Python, FastAPI, SQL, PostgreSQL, Redis, Kafka, Next.js" },
@@ -125,11 +128,12 @@ export const facts = {
 // group to a region in data/brain.js, so clicking the group highlights it there.
 export const technicalSkills = [
   { group: "Machine Learning", region: "ml", items: ["Scikit-learn", "XGBoost", "LightGBM", "Ensemble learning", "Optuna", "SHAP", "Feature engineering", "Clustering", "AutoML", "Pandas", "NumPy"] },
-  { group: "Deep Learning & Computer Vision", region: "dl", items: ["PyTorch", "TensorFlow / Keras", "Hugging Face", "Transformers", "CNNs", "YOLO", "OpenCV"] },
+  { group: "Deep Learning & Computer Vision", region: "dl", items: ["PyTorch", "TensorFlow / Keras", "Hugging Face", "Transformers", "BERT", "1-D CNN", "LSTM", "CNNs", "YOLO", "OpenCV"] },
+  { group: "Time Series & Anomaly Detection", region: "ml", items: ["Time-series forecasting", "tsfresh", "1-D CNN / LSTM / Transformer models", "TimesFM", "Lag-Llama", "Moirai", "Isolation Forest", "PyOD"] },
   { group: "LLM Post-training & Inference", region: "post", items: ["sLLM fine-tuning", "SFT", "LoRA / QLoRA", "DPO", "RLHF (PPO, RLOO)", "Quantization (GGUF, AWQ, GPTQ)", "vLLM", "Ollama", "llama.cpp"] },
   { group: "RAG & Retrieval", region: "rag", items: ["Document parsing (PDF, DOCX)", "Chunking strategies", "Embedding models", "Hybrid search (BM25 + dense)", "Cross-encoder reranking", "Permission-aware retrieval", "Cited answers", "RAG evaluation (Ragas)"] },
   { group: "Knowledge Graphs & Vector DBs", region: "rag", items: ["GraphRAG", "Knowledge graph construction", "Ontology modeling", "Neo4j (Cypher)", "pgvector", "Qdrant", "Milvus"] },
-  { group: "AI Agents", region: "agents", items: ["LangGraph", "LangChain", "Multi-agent systems", "Tool calling", "Structured outputs", "Agent memory", "MCP", "A2A", "Prompt engineering", "Guardrails"] },
+  { group: "AI Agents", region: "agents", items: ["LangGraph", "LangChain", "Multi-agent systems", "Tool calling", "Structured outputs", "Agent memory", "MCP", "A2A", "Prompt engineering", "Guardrails", "Decision models (Jev)"] },
   { group: "LLM Evaluation & Observability", region: "eval", items: ["LangSmith", "Arize Phoenix", "DeepEval", "LLM-as-a-Judge", "OpenTelemetry"] },
   { group: "MLOps & Cloud", region: "mlops", items: ["Docker", "AWS", "S3", "MinIO", "MLflow", "Weights & Biases", "GitHub Actions (CI/CD)", "Model serving"] },
   { group: "Backend & Data", region: "backend", items: ["Python", "FastAPI", "SQL", "PostgreSQL", "Redis", "Kafka", "Next.js"] },
